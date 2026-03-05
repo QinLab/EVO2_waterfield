@@ -1,6 +1,4 @@
 
-(evo2) [hqin@wf-a3-highgpu-1g-1 ~]$ 
-(evo2) [hqin@wf-a3-highgpu-1g-1 ~]$ cat Evo2-waterfield-installation.MD 
 # Evo2 Waterfield Installation
 
 Validated on Waterfield (Hopper node) on **March 5, 2026**.
